@@ -1,6 +1,6 @@
 {
   "pname": "yandex-browser-stable",
-  "version": "26.10.0.1890-1",
-  "hash": "sha256-ocqivyatg1HELGDKwV6ElK4KxsVpANNYjma6uVpWKbI=",
-  "url": "https://repo.yandex.ru/yandex-browser/deb/pool/main/y/yandex-browser-stable/yandex-browser-stable_26.10.0.1890-1_amd64.deb"
+  "version": "26.11.1.1112-1",
+  "hash": "sha256-7lbuNDxJqzNxl94jQ/99YBIZ15u96TDPjbXYkHEE7GI=",
+  "url": "https://repo.yandex.ru/yandex-browser/deb/pool/main/y/yandex-browser-stable/yandex-browser-stable_26.11.1.1112-1_amd64.deb"
 }

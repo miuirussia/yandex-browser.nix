@@ -18,11 +18,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1794550246,
-        "narHash": "sha256-jia1GLQiChH4VsoVcBsXGSv4ucHDEou/abd2ANWvbMo=",
+        "lastModified": 1795679652,
+        "narHash": "sha256-PVgVSKFpNZohsNIQznrrc5oDikyIRpUC4BJ/CBt0ZA0=",
         "owner": "miuirussia",
         "repo": "nixpkgs",
-        "rev": "d39c04c71f4ea7db33c0d50b706eb4364210abd9",
+        "rev": "e307e61a81bcedab4e64ac237db5cf11782fabbe",
         "type": "github"
       },
       "original": {
