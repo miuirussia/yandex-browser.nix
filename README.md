@@ -8,6 +8,31 @@ Nix files for installing Yandex Browser on NixOS
 
 Use cachix cache for faster builds: https://app.cachix.org/cache/yandex-browser-nix#pull
 
+## Run without installing
+
+Use `nix run` together with the Cachix cache to avoid building locally:
+
+```sh
+# Stable version
+nix run \
+  --extra-substituters https://yandex-browser-nix.cachix.org \
+  --extra-trusted-public-keys "yandex-browser-nix.cachix.org-1:KTUynR1mK6m4ZVPgM2U5cb/yTa9vBGMU+eRY/l/b7vw=" \
+  github:miuirussia/yandex-browser.nix#yandex-browser-stable
+
+# Beta version
+nix run \
+  --extra-substituters https://yandex-browser-nix.cachix.org \
+  --extra-trusted-public-keys "yandex-browser-nix.cachix.org-1:KTUynR1mK6m4ZVPgM2U5cb/yTa9vBGMU+eRY/l/b7vw=" \
+  github:miuirussia/yandex-browser.nix#yandex-browser-beta
+```
+
+Alternatively, if you have [Cachix](https://cachix.org) installed, configure the cache once and then run without the extra flags:
+
+```sh
+cachix use yandex-browser-nix
+nix run github:miuirussia/yandex-browser.nix#yandex-browser-stable
+```
+
 ## Installation
 
 1. Using `nix profile`:
